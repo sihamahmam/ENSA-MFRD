@@ -1,4 +1,4 @@
-## Dataset
+## ENSA-MFRD: A Real-World Masked Face Recognition Dataset
 
 The masked face dataset used in this study, **ENSA-MFRD**, is publicly
 available on Kaggle:
