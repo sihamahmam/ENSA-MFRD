@@ -4,6 +4,10 @@ ENSA-MFRD is a dataset of real masked face images of volunteer students recorded
 
 > **Access is on request only.** This repository contains no images. Because the dataset shows real people, who agreed to the use of their images for academic research only, the files are shared only with researchers who sign the Data Use Agreement.
 
+The dataset is hosted as a **private** Kaggle dataset:
+
+- [ENSA-MFRD on Kaggle](https://www.kaggle.com/datasets/sihamahmam/ensa-mfrd) — *not publicly accessible; viewer access is granted individually to researchers whose signed agreement has been received.*
+
 ## Dataset at a glance
 
 | | |
