@@ -13,7 +13,7 @@ The dataset is hosted as a **private** Kaggle dataset:
 | | |
 |:--|:--|
 | Images | 32,177 |
-| Identities | 126 usable for recognition experiments (at least three images each) |
+| Identities | 128 |
 | Masks | Real face masks, worn by the participants at acquisition time |
 | Acquisition | Single lecture hall, ENSA Khouribga |
 | Content | Masked captures only; no unmasked images |
